@@ -1,4 +1,4 @@
-# OVA – Computación y Tecnologías
+# OAV – Computación y Tecnologías
 
 Objeto Virtual de Aprendizaje interactivo con contenidos de evolución del PC, clasificación, hardware/software, numeración decimal y binaria, sistemas expertos, biotecnología (minería de datos), control de procesos, robótica, comunicaciones y redes, e ingeniería de software. Incluye laboratorio de conversión y mini‑quiz.
 
